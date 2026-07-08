@@ -1,3 +1,26 @@
+#  Financial AI Chatbot
+
+An interactive chatbot built with Streamlit that answers questions about the
+financial performance of **Microsoft, Apple, and Tesla** (2023–2025).
+
+## Features
+- Chat-style interface
+- Answers about revenue, net income, profit margin, assets, liabilities, and cash flow
+- Company comparisons (e.g. "Compare Microsoft and Apple revenue in 2025")
+- Year-over-year growth analysis
+- Interactive revenue chart in the sidebar
+
+## Tech Stack
+- Python
+- Streamlit
+- Pandas
+- Plotly
+
+## Run locally
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
 
 test_results.txt (Optional)
 
