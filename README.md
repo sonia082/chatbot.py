@@ -21,8 +21,8 @@ financial performance of **Microsoft, Apple, and Tesla** (2023–2025).
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
-test_results.txt (Optional)
+streamlit live: chatbotpy-gzglpiwd5g7weiduhfjnty
+test_results.txt 
 
 ```txt
 
